@@ -1,6 +1,3 @@
-"This is a sliding window problem"
-
-
 def containsDuplicate(nums) -> bool:
     hashset = set()
     for n in nums:
