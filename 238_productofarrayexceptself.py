@@ -10,3 +10,6 @@ def productExceptSelf(nums):
         res[i] *= postfix
         postfix *= nums[i]
     return res
+
+
+# On Max Product SubArray
